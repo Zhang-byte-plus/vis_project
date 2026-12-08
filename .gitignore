@@ -1,0 +1,11 @@
+node_modules/
+dist/
+/data/*
+!/data/osm-query.txt
+/public/data/
+/zenodo-record.json
+/docs/screenshots/
+__pycache__/
+*.log
+.venv/
+artifacts/

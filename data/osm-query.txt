@@ -1,0 +1,5 @@
+[out:json][timeout:90];(
+way["highway"~"^(motorway|trunk|primary|secondary|tertiary)$"](24.35,117.88,24.80,118.42);
+way["natural"="water"](24.35,117.88,24.80,118.42);
+way["leisure"="park"](24.35,117.88,24.80,118.42);
+);out geom;
